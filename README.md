@@ -3,6 +3,9 @@
 [![License: MIT](https://img.shields.io/github/license/dapeng-del/makefun-toaster-excuse-20261226)](LICENSE)
 [![Python 3](https://img.shields.io/badge/Python-3-blue.svg)](https://www.python.org/)
 [![make.fun](https://img.shields.io/badge/make.fun-bounty-orange.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076)
+[![GitHub stars](https://img.shields.io/github/stars/dapeng-del/makefun-toaster-excuse-20261226)](https://github.com/dapeng-del/makefun-toaster-excuse-20261226/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/dapeng-del/makefun-toaster-excuse-20261226)](https://github.com/dapeng-del/makefun-toaster-excuse-20261226/forks)
+[![Last commit](https://img.shields.io/github/last-commit/dapeng-del/makefun-toaster-excuse-20261226)](https://github.com/dapeng-del/makefun-toaster-excuse-20261226/commits/main/)
 
 Entry for make.fun toaster one-line excuse bounty
 
